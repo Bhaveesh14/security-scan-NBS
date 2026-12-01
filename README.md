@@ -1,6 +1,6 @@
-# Security Scan Practical — AB
+# Security Scan Practical — NBS
 
-Student initials: AB
+Student initials: NBS
 
 This repository demonstrates SAST, SCA and DAST scanning with GitHub Actions.
 
